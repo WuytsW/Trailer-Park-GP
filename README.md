@@ -4,4 +4,4 @@
 
 **Play:** https://www.wuytsw.be/Trailer-Park-GP/
 
-The licences of the libraries and fonts are at the top of the game page.
+Libraries and fonts by others: see [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
